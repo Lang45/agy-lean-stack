@@ -1,0 +1,14 @@
+{
+  "name": "agy-lean-stack",
+  "displayName": "Antigravity 高效并发与精简流程",
+  "version": "1.0.0",
+  "description": "面向 Antigravity 原生 /swarm 体系的高效多代理并发编排与主任务精简插件：仅按质量与完成时间决策，默认按独立切片同轮并发派发，结合原生工作区隔离、极简任务卡、流式解锁、工具优先与正向业务链验证显著缩短总任务完成时间。",
+  "author": {
+    "name": "Lang45"
+  },
+  "suggestedPrompts": [
+    "使用 lean-swarm 将当前多模块任务拆成独立轻中型切片，同轮并发启动 swarm worker 提速推进",
+    "使用 lean-simplify 以最小完整路径推进当前多目标任务，并按正向业务链完成最窄并发验证",
+    "对当前项目并行展开调用链梳理、边界风险审查与测试缺口分析，并在关键节点同步进展"
+  ]
+}
